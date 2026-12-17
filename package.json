@@ -1,0 +1,14 @@
+{
+  "name": "reservas-campus-capas-js",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": { "express": "^5.1.0" },
+  "scripts": {
+    "dev": "node --watch src/main.js",
+    "start": "node src/main.js",
+    "demo": "node src/demo.js",
+    "test": "node --test"
+  }
+}
